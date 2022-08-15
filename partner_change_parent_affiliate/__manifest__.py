@@ -14,5 +14,5 @@
         'views/res_partner.xml',
     ],
     "installable": True,
-    "auto_install": False,
+    "auto_install": True,
 }
